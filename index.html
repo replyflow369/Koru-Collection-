@@ -1,338 +1,96 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-NZ">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Koru & Carat | Everyday Anti-Tarnish Jewelry</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef">
+  <meta name="description" content="Discover considered everyday jewellery from Koru Collection. Explore earrings, necklaces, rings and more. New Zealand based, with worldwide delivery planned.">
+  <title>Koru Collection | Considered Everyday Jewellery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">\n  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Store","name":"Koru Collection","currenciesAccepted":"NZD","areaServed":"Worldwide","description":"New Zealand based jewellery store. Product availability and delivery details are confirmed before launch."}
+  </script>
 </head>
 <body>
-
-  <!-- Scrolling Announcement Bar -->
-  <div class="announcement-bar">
-    <div class="marquee">
-      <span>✦ FREE SHIPPING ON ORDERS OVER ₹3000 / $60 NZD</span>
-      <span>✦ ANTI-TARNISH & WATER-RESISTANT FINISH</span>
-      <span>✦ DIRECT-FROM-INDIA CURATED DESIGNS</span>
-      <span>✦ LOW MOQ & BOUTIQUE PRICING AVAILABLE</span>
-      <span>✦ FREE SHIPPING ON ORDERS OVER ₹3000 / $60 NZD</span>
-      <span>✦ ANTI-TARNISH & WATER-RESISTANT FINISH</span>
-    </div>
-  </div>
-
-  <!-- Header -->
+  <div class="announcement">A NEW ZEALAND-BASED JEWELLERY STORE · INTERNATIONAL DELIVERY DETAILS COMING SOON</div>
   <header class="site-header">
-    <div class="header-inner">
-      <button class="icon-btn" id="menuToggle" aria-label="Open Menu">☰</button>
-      <a href="#" class="brand-logo">
-        <span class="logo-monogram">KC</span>
-        <span class="logo-text">Koru &amp; Carat<small>ANTI-TARNISH JEWELRY</small></span>
-      </a>
-      <div class="header-actions">
-        <button class="icon-btn" id="searchToggle" aria-label="Search">🔍</button>
-        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Cart">
-          🛍️ <span class="cart-badge" id="cartCount">0</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Search Bar Drawer -->
-    <div class="search-drawer" id="searchDrawer">
-      <input type="text" id="searchInput" placeholder="Search by model (e.g., A99, B80) or style..." />
+    <a class="brand" href="#" aria-label="Koru Collection home"><span class="brand-mark">K</span><span>KORU COLLECTION<small>JEWELLERY, CONSIDERED</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#story">Our approach</a><a href="#faq">FAQs</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Open product search">⌕</button>
+      <button class="bag-button" id="cartToggle" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
     </div>
   </header>
-
-  <!-- Mobile Slide Navigation -->
-  <nav class="mobile-nav" id="mobileNav">
-    <div class="mobile-nav-header">
-      <span>Collections</span>
-      <button id="closeNav">✕</button>
-    </div>
-    <ul>
-      <li><a href="#categories" class="nav-link">Shop by Category</a></li>
-      <li><a href="#under50" class="nav-link">Styles Under ₹50</a></li>
-      <li><a href="#under100" class="nav-link">Styles Under ₹100</a></li>
-      <li><a href="#premium" class="nav-link">Premium Anti-Tarnish</a></li>
-      <li><a href="#all-catalog" class="nav-link">Full Model Catalog (43 Designs)</a></li>
-      <li><a href="#faq" class="nav-link">FAQs &amp; Policies</a></li>
-    </ul>
+  <nav class="mobile-menu" id="mobileMenu" hidden aria-label="Mobile navigation">
+    <a href="#shop">Shop collection</a><a href="#story">Our approach</a><a href="#faq">FAQs</a>
   </nav>
-
-  <!-- Hero Section -->
   <section class="hero">
-    <div class="hero-overlay">
-      <p class="hero-script">explore</p>
-      <h1 class="hero-title">anti tarnish<br><span>jewellery</span></h1>
-      <div class="hero-card">
-        <h2>Shine Always</h2>
-        <p>No Fade. No Worries.</p>
-        <a href="#all-catalog" class="btn-primary">Shop Collection</a>
-      </div>
+    <img class="hero-image" src="assets/koru-hero.png" alt="Gold-toned jewellery styled on warm natural stone and linen">
+    <div class="hero-copy">
+      <p class="eyebrow">THE EVERYDAY EDIT</p>
+      <h1>Little details.<br><em>Lasting impression.</em></h1>
+      <p class="hero-lede">A considered collection of jewellery for the everyday and everything after.</p>
+      <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
+      <p class="hero-note">New Zealand based · Worldwide delivery planned</p>
     </div>
   </section>
-
-  <!-- Angled Category Grid -->
-  <section class="category-section" id="categories">
-    <div class="container">
-      <div class="category-grid">
-        <div class="cat-card" data-filter="Earrings">
-          <div class="cat-thumb">✨</div>
-          <span>Earrings &amp; Studs →</span>
-        </div>
-        <div class="cat-card" data-filter="Necklaces">
-          <div class="cat-thumb">📿</div>
-          <span>Necklaces →</span>
-        </div>
-        <div class="cat-card" data-filter="Rings">
-          <div class="cat-thumb">💍</div>
-          <span>Finger Rings →</span>
-        </div>
-        <div class="cat-card" data-filter="Bracelets">
-          <div class="cat-thumb">⚜️</div>
-          <span>Bangles &amp; Cuffs →</span>
-        </div>
-        <div class="cat-card" data-filter="Anklets">
-          <div class="cat-thumb">🌿</div>
-          <span>Anklets →</span>
-        </div>
-        <div class="cat-card" data-filter="Combos">
-          <div class="cat-thumb">🎁</div>
-          <span>Combo Sets →</span>
-        </div>
+  <main>
+    <section class="intro-strip" id="story">
+      <p class="eyebrow">KORU COLLECTION</p>
+      <h2>Thoughtful pieces, <em>everyday possibility.</em></h2>
+      <p>Discover affordable everyday jewellery with opening collection prices in NZD. Product photography, final landed costs and delivery options are being confirmed before orders open.</p>
+    </section>
+    <section class="shop-section" id="shop">
+      <div class="section-top">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Find your <em>favourite.</em></h2></div>
+        <label class="search-field"><span class="sr-only">Search products</span><input id="searchInput" type="search" placeholder="Search style or model…" autocomplete="off"></label>
       </div>
-    </div>
-  </section>
-
-  <!-- Styles Under ₹50 -->
-  <section class="product-section" id="under50">
-    <div class="container">
-      <h2 class="section-heading">Styles Under <span>₹50</span></h2>
-      <div class="product-grid" id="gridUnder50"></div>
-    </div>
-  </section>
-
-  <!-- Styles Under ₹100 -->
-  <section class="product-section alt-bg" id="under100">
-    <div class="container">
-      <h2 class="section-heading">Styles Under <span>₹100</span></h2>
-      <div class="product-grid" id="gridUnder100"></div>
-    </div>
-  </section>
-
-  <!-- Shop by Videos -->
-  <section class="video-section">
-    <div class="container">
-      <h2 class="section-heading">SHOP BY <span>VIDEOS</span></h2>
-      <div class="video-grid">
-        <div class="video-card">
-          <div class="video-placeholder">
-            <span class="play-icon">▶</span>
-            <p>Waterproof &amp; Sweatproof Gold Polish Test</p>
-          </div>
-        </div>
-        <div class="video-card">
-          <div class="video-placeholder">
-            <span class="play-icon">▶</span>
-            <p>Everyday Stackable Rings &amp; Cuffs Showcase</p>
-          </div>
-        </div>
+      <div class="filter-row" id="filters" aria-label="Filter products">
+        <button class="filter active" data-category="All">All pieces</button>
+        <button class="filter" data-category="Earrings">Earrings</button>
+        <button class="filter" data-category="Necklaces">Necklaces</button>
+        <button class="filter" data-category="Rings">Rings</button>
+        <button class="filter" data-category="Bracelets">Bracelets</button>
+        <button class="filter" data-category="Anklets">Anklets</button>
+        <button class="filter" data-category="Combos">Sets</button>
       </div>
+      <p class="catalog-note" id="catalogStatus" aria-live="polite">46 designs · Opening NZD prices shown · Orders open once product and delivery details are confirmed.</p>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+    <section class="promise">
+      <div><span class="promise-number">01</span><h3>Clear pricing</h3><p>Final prices will be shown in NZD before checkout opens.</p></div>
+      <div><span class="promise-number">02</span><h3>Considered delivery</h3><p>Delivery costs and estimated timeframes will be displayed before payment.</p></div>
+      <div><span class="promise-number">03</span><h3>Helpful support</h3><p>Customer contact and after-sales details will be published before launch.</p></div>
+    </section>
+    <section class="faq-section" id="faq">
+      <p class="eyebrow">GOOD TO KNOW</p><h2>A few <em>answers.</em></h2>
+      <details><summary>When can I place an order?</summary><p>Online ordering is not open yet. We are confirming product prices, photographs, stock, shipping and business details first.</p></details>
+      <details><summary>Where will you ship?</summary><p>Koru Collection plans to fulfil orders from New Zealand and offer worldwide delivery. Destination coverage, rates, customs responsibilities and delivery estimates will be published once confirmed.</p></details>
+      <details><summary>What currency will prices use?</summary><p>Customer-facing prices are planned to be displayed in New Zealand dollars (NZD). Supplier costs are not retail prices and will not be shown to customers.</p></details>
+      <details><summary>What about GST?</summary><p>GST treatment is being confirmed. The store will display tax information accurately once the business’s registration status and pricing approach are finalised.</p></details>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-main">
+      <div><a class="brand brand-footer" href="#"><span class="brand-mark">K</span><span>KORU COLLECTION<small>JEWELLERY, CONSIDERED</small></span></a><p class="footer-copy">A New Zealand-based jewellery store in the making.</p></div>
+      <div><h3>Explore</h3><a href="#shop">Collection</a><a href="#story">Our approach</a><a href="#faq">FAQs</a></div>
+      <div><h3>Information</h3><a href="policies/shipping.html">Shipping information</a><a href="policies/returns.html">Returns & consumer rights</a><a href="policies/privacy.html">Privacy notice</a><a href="policies/terms.html">Website terms</a></div>
+      <div><h3>Get in touch</h3><p>Customer support details will be published before orders open.</p></div>
     </div>
-  </section>
-
-  <!-- Premium Anti-Tarnish Stuff -->
-  <section class="product-section" id="premium">
-    <div class="container">
-      <h2 class="section-heading">Premium <span>Anti Tarnish</span> Collection</h2>
-      <div class="product-grid" id="gridPremium"></div>
-    </div>
-  </section>
-
-  <!-- Full Searchable Catalog (All 43 Models) -->
-  <section class="product-section alt-bg" id="all-catalog">
-    <div class="container">
-      <h2 class="section-heading">Complete <span>Inventory Catalog</span></h2>
-      <div class="filter-bar">
-        <button class="filter-pill active" data-cat="All">All Models (43)</button>
-        <button class="filter-pill" data-cat="Earrings">Earrings</button>
-        <button class="filter-pill" data-cat="Necklaces">Necklaces</button>
-        <button class="filter-pill" data-cat="Rings">Rings</button>
-        <button class="filter-pill" data-cat="Bracelets">Bracelets</button>
-        <button class="filter-pill" data-cat="Anklets">Anklets</button>
-        <button class="filter-pill" data-cat="Combos">Combos</button>
-      </div>
-      <div class="product-grid" id="gridAll"></div>
-    </div>
-  </section>
-
-  <!-- Why Buy From Us Comparison Table -->
-  <section class="comparison-section">
-    <div class="container">
-      <h2 class="section-heading">Why <span>Buy</span> from Us?</h2>
-      <div class="comparison-table">
-        <div class="comp-row comp-header">
-          <div>Feature</div>
-          <div class="highlight-col">Koru &amp; Carat</div>
-          <div>Others</div>
-        </div>
-        <div class="comp-row">
-          <div>Anti-Tarnish Guarantee</div>
-          <div class="highlight-col">✔</div>
-          <div>✕</div>
-        </div>
-        <div class="comp-row">
-          <div>Low MOQ (2–3 Pcs/Model)</div>
-          <div class="highlight-col">✔</div>
-          <div>✕</div>
-        </div>
-        <div class="comp-row">
-          <div>High Retail Margins</div>
-          <div class="highlight-col">✔</div>
-          <div>✕</div>
-        </div>
-        <div class="comp-row">
-          <div>Skin-Safe Hypoallergenic</div>
-          <div class="highlight-col">✔</div>
-          <div>✕</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section class="testimonials-section">
-    <div class="container">
-      <h2 class="section-heading">Our <span>Testimonials</span></h2>
-      <div class="testimonial-grid">
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <h4>Harshita Sharma</h4>
-          <p>"Started my boutique page with a small batch and the anti-tarnish finish sold out within days. Zero complaints about fading!"</p>
-          <span class="loc">Mohali</span>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <h4>Ananya</h4>
-          <p>"The margins and finishing are far better than regular fashion jewelry. Customers keep coming back for restocks."</p>
-          <span class="loc">New Delhi</span>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <h4>Divya</h4>
-          <p>"Love the low MOQ per model—it lets me offer 40+ trendy designs without tying up huge capital."</p>
-          <span class="loc">Ambala</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Connect With Us -->
-  <section class="connect-section">
-    <div class="container">
-      <h2 class="section-heading">Connect with <span>Us</span></h2>
-      <div class="connect-grid">
-        <div class="connect-card">
-          <div class="connect-icon">📞</div>
-          <h3>Call / WhatsApp</h3>
-          <p>+64 21 000 0000</p>
-        </div>
-        <div class="connect-card">
-          <div class="connect-icon">💬</div>
-          <h3>Chat with Us</h3>
-          <p>Direct styling &amp; order support</p>
-        </div>
-        <div class="connect-card">
-          <div class="connect-icon">✉️</div>
-          <h3>Email Us</h3>
-          <p>hello@koruandcarat.com</p>
-        </div>
-      </div>
-      <p class="trust-badge">Trusted by 10,000+ Jewelry Lovers &amp; Boutiques</p>
-    </div>
-  </section>
-
-  <!-- FAQ Accordion -->
-  <section class="faq-section" id="faq">
-    <div class="container">
-      <p class="eyebrow">MOST ASKED QUESTIONS</p>
-      <h2 class="section-heading">FAQ's</h2>
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>Q. Are all products anti-tarnish and water-resistant?</summary>
-          <p>Yes. Every piece is crafted with PVD / premium anti-tarnish plating designed to resist sweat, humidity, and everyday wear without fading.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Q. What is the minimum order quantity (MOQ)?</summary>
-          <p>You can order single retail pieces or small boutique packs starting from just 2 to 3 pieces per model code.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Q. How do I order by Model Number?</summary>
-          <p>Add your desired models to the bag and click "Send Order via WhatsApp" or checkout directly with your model summary.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Q. Do you ship across New Zealand, Australia, and India?</summary>
-          <p>Yes, we offer tracked domestic and international shipping with free delivery on orders above ₹3,000 / $60 NZD.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <h3 class="footer-brand">Koru &amp; Carat</h3>
-        <p>Curated everyday luxury &amp; anti-tarnish jewelry crafted for lasting shine.</p>
-      </div>
-      <div>
-        <h4>Subscribe to our emails</h4>
-        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
-          <input type="email" placeholder="Email" required />
-          <button type="submit">Sign up</button>
-        </form>
-      </div>
-      <div>
-        <h4>Useful Links</h4>
-        <ul>
-          <li><a href="#all-catalog">Catalog</a></li>
-          <li><a href="#premium">Anti-Tarnish</a></li>
-          <li><a href="#faq">FAQs</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Our Policies</h4>
-        <ul>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Refund Policy</a></li>
-          <li><a href="#">Shipping Policy</a></li>
-          <li><a href="#">Terms of Service</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 Koru &amp; Carat Jewelry. All Rights Reserved.</p>
-    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Koru Collection</span><span>Prices intended to be displayed in NZD</span></div>
   </footer>
-
-  <!-- Cart Drawer -->
-  <aside class="cart-drawer" id="cartDrawer">
-    <div class="cart-header">
-      <h3>Your Selected Bag</h3>
-      <button id="closeCart">✕</button>
-    </div>
-    <div class="cart-items" id="cartItems"></div>
-    <div class="cart-footer">
-      <div class="cart-total">
-        <span>Total Estimate:</span>
-        <strong id="cartTotal">₹0.00</strong>
-      </div>
-      <button class="btn-primary full-width" id="whatsappOrderBtn">Send Order Inquiry via WhatsApp</button>
-    </div>
+  <div class="drawer-backdrop" id="backdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer-head"><h2 id="cartTitle">Your bag <span id="drawerCount">(0)</span></h2><button id="closeCart" aria-label="Close bag">×</button></div>
+    <div class="drawer-items" id="cartItems"><p class="empty-bag">Your bag is waiting for something lovely.</p></div>
+    <div class="drawer-foot"><p class="cart-total"><span>Subtotal</span><strong id="cartTotal">NZ$0.00</strong></p><p class="checkout-hold">Ordering is not open yet. Final NZD retail prices, shipping rates and tax settings must be confirmed before secure checkout can be enabled.</p><button class="button button-disabled" disabled>Checkout opening soon</button></div>
   </aside>
-
-  <script src="app.js"></script>
+  <script src="app.js" defer></script>
 </body>
 </html>

@@ -1,189 +1,86 @@
-// Complete Product Catalog extracted from Supplier Order Screenshots
-const PRODUCTS = [
-  // Screenshot 1
-  { model: "A99", name: "Crimson Mini Drop Studs", category: "Earrings", quality: "Anti-Tarnish • 18K Gold Plated", price: 30, stock: 3, icon: "✨" },
-  { model: "A260", name: "Sculpted Wave Hoop Earrings", category: "Earrings", quality: "Anti-Tarnish • Waterproof", price: 80, stock: 3, icon: "✨" },
-  { model: "A209", name: "Multi-Hoop Gold Statement Pack", category: "Combos", quality: "Anti-Tarnish • PVD Finish", price: 80, stock: 3, icon: "🎁" },
-  { model: "A128", name: "Teardrop Satin Gold Drops", category: "Earrings", quality: "Anti-Tarnish • Lightweight", price: 50, stock: 3, icon: "✨" },
-  { model: "A280", name: "Ruby Petite Heart Studs", category: "Earrings", quality: "Anti-Tarnish • Skin-Safe", price: 50, stock: 3, icon: "✨" },
-  { model: "A101", name: "Pearl Dangle Minimalist Earrings", category: "Earrings", quality: "Anti-Tarnish • 18K Gold Tone", price: 70, stock: 3, icon: "✨" },
-  { model: "B271", name: "Textured Sunburst Disc Studs", category: "Earrings", quality: "Premium Anti-Tarnish", price: 75, stock: 3, icon: "✨" },
-  { model: "B80", name: "Signature Bold Sleek Cuff Bangle", category: "Bracelets", quality: "Premium PVD • Tarnish-Free", price: 125, stock: 2, icon: "⚜️" },
-  { model: "B67", name: "Ribbed Dome Statement Ring", category: "Rings", quality: "Anti-Tarnish • Adjustable", price: 60, stock: 2, icon: "💍" },
-  { model: "B64", name: "Midnight Sapphire Signet Ring", category: "Rings", quality: "Anti-Tarnish • 18K Gold Plated", price: 65, stock: 2, icon: "💍" },
-  { model: "B65", name: "Crisscross Criss-Band Gold Ring", category: "Rings", quality: "Anti-Tarnish • Everyday Wear", price: 45, stock: 2, icon: "💍" },
-  { model: "A117", name: "Dainty Crystal Ear Cuff Duo", category: "Earrings", quality: "Anti-Tarnish • Hypoallergenic", price: 40, stock: 2, icon: "✨" },
+const PRODUCTS = [{"model": "A99", "name": "Crimson Mini Drop Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • 18K Gold Plated", "priceNZDCents": 1990, "image": "assets/products/a99.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A260", "name": "Sculpted Wave Hoop Earrings", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Waterproof", "priceNZDCents": 2490, "image": "assets/products/a260.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A209", "name": "Multi-Hoop Gold Statement Pack", "category": "Combos", "supplierDescription": "Anti-Tarnish • PVD Finish", "priceNZDCents": 3490, "image": "assets/products/a209.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A128", "name": "Teardrop Satin Gold Drops", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Lightweight", "priceNZDCents": 2290, "image": "assets/products/a128.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A280", "name": "Ruby Petite Heart Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Skin-Safe", "priceNZDCents": 2290, "image": "assets/products/a280.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A101", "name": "Pearl Dangle Minimalist Earrings", "category": "Earrings", "supplierDescription": "Anti-Tarnish • 18K Gold Tone", "priceNZDCents": 2490, "image": "assets/products/a101.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "B271", "name": "Textured Sunburst Disc Studs", "category": "Earrings", "supplierDescription": "Premium Anti-Tarnish", "priceNZDCents": 2490, "image": "assets/products/b271.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "B80", "name": "Signature Bold Sleek Cuff Bangle", "category": "Bracelets", "supplierDescription": "Premium PVD • Tarnish-Free", "priceNZDCents": 3490, "image": "assets/products/b80.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "B67", "name": "Ribbed Dome Statement Ring", "category": "Rings", "supplierDescription": "Anti-Tarnish • Adjustable", "priceNZDCents": 2490, "image": "assets/products/b67.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "B64", "name": "Midnight Sapphire Signet Ring", "category": "Rings", "supplierDescription": "Anti-Tarnish • 18K Gold Plated", "priceNZDCents": 2490, "image": "assets/products/b64.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "B65", "name": "Crisscross Criss-Band Gold Ring", "category": "Rings", "supplierDescription": "Anti-Tarnish • Everyday Wear", "priceNZDCents": 2290, "image": "assets/products/b65.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A117", "name": "Dainty Crystal Ear Cuff Duo", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Hypoallergenic", "priceNZDCents": 2290, "image": "assets/products/a117.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "B224", "name": "Swirl Medallion Pendant Chain", "category": "Necklaces", "supplierDescription": "Premium Anti-Tarnish", "priceNZDCents": 2990, "image": "assets/products/b224.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A187", "name": "Enamel Crimson Clover Drops", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Gold Plated", "priceNZDCents": 2490, "image": "assets/products/a187.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A229", "name": "6-Pair Everyday Hoop Set", "category": "Combos", "supplierDescription": "Premium Anti-Tarnish", "priceNZDCents": 3990, "image": "assets/products/a229.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A90", "name": "Crystal Dewdrop Dangle Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Lightweight", "priceNZDCents": 2290, "image": "assets/products/a90.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A73", "name": "Classic Pearl Halo Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • 18K Tone", "priceNZDCents": 2290, "image": "assets/products/a73.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A255", "name": "Emerald Cut Bezel Chain Necklace", "category": "Necklaces", "supplierDescription": "Premium PVD • Waterproof", "priceNZDCents": 3490, "image": "assets/products/a255.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A181", "name": "Velvet Noir Drop Earrings", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Skin-Safe", "priceNZDCents": 2290, "image": "assets/products/a181.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A195", "name": "Blush Pearl Solitaire Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Minimalist", "priceNZDCents": 1990, "image": "assets/products/a195.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "B192", "name": "Delicate Clover Charm Necklace", "category": "Necklaces", "supplierDescription": "Anti-Tarnish • 18K Gold Plated", "priceNZDCents": 2990, "image": "assets/products/b192.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A104", "name": "Obsidian Disc Minimal Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Everyday Wear", "priceNZDCents": 1990, "image": "assets/products/a104.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A127", "name": "Brushed Gold Oval Drop Earrings", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Tarnish-Free", "priceNZDCents": 2490, "image": "assets/products/a127.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "B113", "name": "Layered Dainty Bar Necklace", "category": "Necklaces", "supplierDescription": "Premium Anti-Tarnish", "priceNZDCents": 3290, "image": "assets/products/b113.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A282", "name": "9-Pair Luxe Stud & Pearl Box", "category": "Combos", "supplierDescription": "Premium Anti-Tarnish", "priceNZDCents": 3990, "image": "assets/products/a282.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A103", "name": "Mother-of-Pearl Heart Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • 18K Gold Plated", "priceNZDCents": 2490, "image": "assets/products/a103.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A61", "name": "Dainty Gold Bead Charm Anklet", "category": "Anklets", "supplierDescription": "Anti-Tarnish • Waterproof", "priceNZDCents": 2490, "image": "assets/products/a61.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A246", "name": "Open Geometric Teardrop Hoops", "category": "Earrings", "supplierDescription": "Premium Anti-Tarnish", "priceNZDCents": 2790, "image": "assets/products/a246.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A177", "name": "Two-Tone Monochrome Enamel Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Hypoallergenic", "priceNZDCents": 2290, "image": "assets/products/a177.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A196", "name": "Butterfly Pearl Threader Drops", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Lightweight", "priceNZDCents": 2490, "image": "assets/products/a196.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A189", "name": "Petite Solitaire Heart Necklace", "category": "Necklaces", "supplierDescription": "Anti-Tarnish • Daily Wear", "priceNZDCents": 2990, "image": "assets/products/a189.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A3", "name": "Emerald Drop Statement Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Gold Plated", "priceNZDCents": 2490, "image": "assets/products/a3.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A141", "name": "Sky Blue Enamel Heart Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Skin-Safe", "priceNZDCents": 2290, "image": "assets/products/a141.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A51", "name": "Mini Daisy CZ Ear Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Minimalist", "priceNZDCents": 1990, "image": "assets/products/a51.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A165", "name": "Chunky Ribbed Huggie Hoops", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Waterproof", "priceNZDCents": 2490, "image": "assets/products/a165.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A222", "name": "Woven Gold Band Statement Ring", "category": "Rings", "supplierDescription": "Premium Anti-Tarnish", "priceNZDCents": 2790, "image": "assets/products/a222.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A178", "name": "Monarch Butterfly Mini Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Lightweight", "priceNZDCents": 1990, "image": "assets/products/a178.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A199", "name": "Twist Rope Huggie Earrings", "category": "Earrings", "supplierDescription": "Anti-Tarnish • 18K Tone", "priceNZDCents": 2490, "image": "assets/products/a199.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A322", "name": "Minimalist Stackable Band Set", "category": "Rings", "supplierDescription": "Anti-Tarnish • Everyday Wear", "priceNZDCents": 2990, "image": "assets/products/a322.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A310", "name": "Molten Gold Dome Stud Earrings", "category": "Earrings", "supplierDescription": "Premium Anti-Tarnish", "priceNZDCents": 2490, "image": "assets/products/a310.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A171", "name": "Noir & Gold Floral Drop Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Hypoallergenic", "priceNZDCents": 2290, "image": "assets/products/a171.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A166", "name": "Crystal Pavé Square Huggies", "category": "Earrings", "supplierDescription": "Anti-Tarnish • 18K Plated", "priceNZDCents": 2790, "image": "assets/products/a166.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A84", "name": "Teal Stone Vintage Oval Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Gold Tone", "priceNZDCents": 2490, "image": "assets/products/a84.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A136", "name": "Floral Pearl Cluster Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Lightweight", "priceNZDCents": 2290, "image": "assets/products/a136.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A156", "name": "Sapphire Square Frame Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Skin-Safe", "priceNZDCents": 2490, "image": "assets/products/a156.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}, {"model": "A60", "name": "Classic Petite Knot Studs", "category": "Earrings", "supplierDescription": "Anti-Tarnish • Daily Wear", "priceNZDCents": 1990, "image": "assets/products/a60.jpg", "availability": "confirm-before-launch", "pricingLabel": "Opening collection price"}];
 
-  // Screenshot 2
-  { model: "B224", name: "Swirl Medallion Pendant Chain", category: "Necklaces", quality: "Premium Anti-Tarnish", price: 90, stock: 2, icon: "📿" },
-  { model: "A187", name: "Enamel Crimson Clover Drops", category: "Earrings", quality: "Anti-Tarnish • Gold Plated", price: 60, stock: 3, icon: "✨" },
-  { model: "A229", name: "6-Pair Everyday Hoop Set", category: "Combos", quality: "Premium Anti-Tarnish", price: 100, stock: 2, icon: "🎁" },
-  { model: "A90", name: "Crystal Dewdrop Dangle Studs", category: "Earrings", quality: "Anti-Tarnish • Lightweight", price: 50, stock: 3, icon: "✨" },
-  { model: "A73", name: "Classic Pearl Halo Studs", category: "Earrings", quality: "Anti-Tarnish • 18K Tone", price: 50, stock: 2, icon: "✨" },
-  { model: "A255", name: "Emerald Cut Bezel Chain Necklace", category: "Necklaces", quality: "Premium PVD • Waterproof", price: 120, stock: 3, icon: "📿" },
-  { model: "A181", name: "Velvet Noir Drop Earrings", category: "Earrings", quality: "Anti-Tarnish • Skin-Safe", price: 50, stock: 3, icon: "✨" },
-  { model: "A195", name: "Blush Pearl Solitaire Studs", category: "Earrings", quality: "Anti-Tarnish • Minimalist", price: 40, stock: 3, icon: "✨" },
-  { model: "B192", name: "Delicate Clover Charm Necklace", category: "Necklaces", quality: "Anti-Tarnish • 18K Gold Plated", price: 75, stock: 3, icon: "📿" },
-  { model: "A104", name: "Obsidian Disc Minimal Studs", category: "Earrings", quality: "Anti-Tarnish • Everyday Wear", price: 50, stock: 3, icon: "✨" },
-  { model: "A127", name: "Brushed Gold Oval Drop Earrings", category: "Earrings", quality: "Anti-Tarnish • Tarnish-Free", price: 70, stock: 3, icon: "✨" },
-  { model: "B113", name: "Layered Dainty Bar Necklace", category: "Necklaces", quality: "Premium Anti-Tarnish", price: 85, stock: 3, icon: "📿" },
-
-  // Screenshot 3
-  { model: "A282", name: "9-Pair Luxe Stud & Pearl Box", category: "Combos", quality: "Premium Anti-Tarnish", price: 120, stock: 3, icon: "🎁" },
-  { model: "A103", name: "Mother-of-Pearl Heart Studs", category: "Earrings", quality: "Anti-Tarnish • 18K Gold Plated", price: 70, stock: 3, icon: "✨" },
-  { model: "A61", name: "Dainty Gold Bead Charm Anklet", category: "Anklets", quality: "Anti-Tarnish • Waterproof", price: 70, stock: 2, icon: "🌿" },
-  { model: "A246", name: "Open Geometric Teardrop Hoops", category: "Earrings", quality: "Premium Anti-Tarnish", price: 90, stock: 3, icon: "✨" },
-  { model: "A177", name: "Two-Tone Monochrome Enamel Studs", category: "Earrings", quality: "Anti-Tarnish • Hypoallergenic", price: 70, stock: 3, icon: "✨" },
-  { model: "A196", name: "Butterfly Pearl Threader Drops", category: "Earrings", quality: "Anti-Tarnish • Lightweight", price: 60, stock: 3, icon: "✨" },
-  { model: "A189", name: "Petite Solitaire Heart Necklace", category: "Necklaces", quality: "Anti-Tarnish • Daily Wear", price: 70, stock: 2, icon: "📿" },
-  { model: "A3", name: "Emerald Drop Statement Studs", category: "Earrings", quality: "Anti-Tarnish • Gold Plated", price: 60, stock: 3, icon: "✨" },
-  { model: "A141", name: "Sky Blue Enamel Heart Studs", category: "Earrings", quality: "Anti-Tarnish • Skin-Safe", price: 50, stock: 3, icon: "✨" },
-  { model: "A51", name: "Mini Daisy CZ Ear Studs", category: "Earrings", quality: "Anti-Tarnish • Minimalist", price: 40, stock: 3, icon: "✨" },
-  { model: "A165", name: "Chunky Ribbed Huggie Hoops", category: "Earrings", quality: "Anti-Tarnish • Waterproof", price: 50, stock: 3, icon: "✨" },
-
-  // Screenshot 4
-  { model: "A222", name: "Woven Gold Band Statement Ring", category: "Rings", quality: "Premium Anti-Tarnish", price: 85, stock: 3, icon: "💍" },
-  { model: "A178", name: "Monarch Butterfly Mini Studs", category: "Earrings", quality: "Anti-Tarnish • Lightweight", price: 50, stock: 3, icon: "✨" },
-  { model: "A199", name: "Twist Rope Huggie Earrings", category: "Earrings", quality: "Anti-Tarnish • 18K Tone", price: 55, stock: 3, icon: "✨" },
-  { model: "A322", name: "Minimalist Stackable Band Set", category: "Rings", quality: "Anti-Tarnish • Everyday Wear", price: 70, stock: 2, icon: "💍" },
-  { model: "A310", name: "Molten Gold Dome Stud Earrings", category: "Earrings", quality: "Premium Anti-Tarnish", price: 80, stock: 3, icon: "✨" },
-  { model: "A171", name: "Noir & Gold Floral Drop Studs", category: "Earrings", quality: "Anti-Tarnish • Hypoallergenic", price: 50, stock: 3, icon: "✨" },
-  { model: "A166", name: "Crystal Pavé Square Huggies", category: "Earrings", quality: "Anti-Tarnish • 18K Plated", price: 75, stock: 3, icon: "✨" },
-  { model: "A84", name: "Teal Stone Vintage Oval Studs", category: "Earrings", quality: "Anti-Tarnish • Gold Tone", price: 60, stock: 3, icon: "✨" },
-  { model: "A136", name: "Floral Pearl Cluster Studs", category: "Earrings", quality: "Anti-Tarnish • Lightweight", price: 50, stock: 3, icon: "✨" },
-  { model: "A156", name: "Sapphire Square Frame Studs", category: "Earrings", quality: "Anti-Tarnish • Skin-Safe", price: 70, stock: 3, icon: "✨" },
-  { model: "A60", name: "Classic Petite Knot Studs", category: "Earrings", quality: "Anti-Tarnish • Daily Wear", price: 50, stock: 3, icon: "✨" }
-];
-
+const money = new Intl.NumberFormat("en-NZ", { style: "currency", currency: "NZD" });
+let activeCategory = "All";
 let cart = [];
 
-function createProductCard(item) {
-  return `
-    <div class="product-card">
-      <div>
-        <div class="product-visual">
-          <span class="badge-quality">${item.quality.split("•")[0].trim()}</span>
-          <span style="font-size:2.8rem;">${item.icon}</span>
-          <span class="badge-stock">In Stock: ${item.stock}</span>
-        </div>
-        <div class="model-tag">Model: ${item.model} • ${item.category}</div>
-        <h3 class="product-title">${item.name}</h3>
-        <div class="product-price">₹${item.price.toFixed(2)}</div>
-      </div>
-      <button class="add-btn" onclick="addToCart('${item.model}')">Add to Bag</button>
-    </div>
-  `;
+const grid = document.getElementById("productGrid");
+const searchInput = document.getElementById("searchInput");
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, c => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[c]);
 }
 
-function renderCatalog(filterCategory = "All", searchQuery = "") {
-  const under50 = PRODUCTS.filter(p => p.price <= 50).slice(0, 8);
-  const under100 = PRODUCTS.filter(p => p.price > 50 && p.price <= 100).slice(0, 8);
-  const premium = PRODUCTS.filter(p => p.price >= 80);
+function productCard(product) {
+  const canSell = Number.isInteger(product.priceNZDCents) && product.priceNZDCents > 0;
+  return `<article class="product-card">
+    <div class="product-photo" role="img" aria-label="Product photograph for ${escapeHTML(product.name)} not yet supplied">
+      <div class="photo-placeholder"><span class="ornament" aria-hidden="true">✧</span><small>Product photograph<br>coming soon</small></div>
+    </div>
+    <div class="product-info">
+      <div class="product-meta">${escapeHTML(product.model)} · ${escapeHTML(product.category)}</div>
+      <h3 class="product-title">${escapeHTML(product.name)}</h3>
+      <p class="product-description">Product details and material specifications will be confirmed before launch.</p>
+      <p class="product-price">${canSell ? `<span class="price-label">Opening collection price</span> ${money.format(product.priceNZDCents / 100)}` : '<span class="price-pending">NZD price to be confirmed</span>'}</p>
+      <button type="button" disabled aria-disabled="true">Available when store opens</button>
+    </div>
+  </article>`;
+}
 
-  document.getElementById("gridUnder50").innerHTML = under50.map(createProductCard).join("");
-  document.getElementById("gridUnder100").innerHTML = under100.map(createProductCard).join("");
-  document.getElementById("gridPremium").innerHTML = premium.map(createProductCard).join("");
-
-  const filteredAll = PRODUCTS.filter(p => {
-    const matchesCat = filterCategory === "All" || p.category === filterCategory;
-    const q = searchQuery.toLowerCase();
-    const matchesSearch = p.model.toLowerCase().includes(q) || p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
-    return matchesCat && matchesSearch;
+function renderProducts() {
+  const query = searchInput.value.trim().toLowerCase();
+  const filtered = PRODUCTS.filter(p => {
+    const categoryMatch = activeCategory === "All" || p.category === activeCategory;
+    const queryMatch = `${p.model} ${p.name} ${p.category}`.toLowerCase().includes(query);
+    return categoryMatch && queryMatch;
   });
-
-  document.getElementById("gridAll").innerHTML = filteredAll.length
-    ? filteredAll.map(createProductCard).join("")
-    : `<p style="grid-column:1/-1;text-align:center;">No models matched "${searchQuery}".</p>`;
+  grid.innerHTML = filtered.length ? filtered.map(productCard).join("") :
+    `<p>No products match that search. Try another style or model number.</p>`;
+  document.getElementById("catalogStatus").textContent =
+    `${filtered.length} of ${PRODUCTS.length} draft catalogue designs. Opening NZD prices are indicative; photographs and availability are being confirmed.`;
 }
 
-function addToCart(modelCode) {
-  const product = PRODUCTS.find(p => p.model === modelCode);
-  const existing = cart.find(c => c.model === modelCode);
-  if (existing) {
-    existing.qty += 1;
-  } else {
-    cart.push({ ...product, qty: 1 });
-  }
-  updateCartUI();
-  document.getElementById("cartDrawer").classList.add("open");
+document.getElementById("filters").addEventListener("click", event => {
+  const button = event.target.closest("[data-category]");
+  if (!button) return;
+  activeCategory = button.dataset.category;
+  document.querySelectorAll(".filter").forEach(el => el.classList.toggle("active", el === button));
+  renderProducts();
+});
+searchInput.addEventListener("input", renderProducts);
+
+const drawer = document.getElementById("cartDrawer");
+const backdrop = document.getElementById("backdrop");
+function openCart() {
+  drawer.classList.add("open");
+  drawer.setAttribute("aria-hidden", "false");
+  backdrop.hidden = false;
+  document.getElementById("closeCart").focus();
 }
-
-function removeFromCart(modelCode) {
-  cart = cart.filter(c => c.model !== modelCode);
-  updateCartUI();
+function closeCart() {
+  drawer.classList.remove("open");
+  drawer.setAttribute("aria-hidden", "true");
+  backdrop.hidden = true;
 }
+document.getElementById("cartToggle").addEventListener("click", openCart);
+document.getElementById("closeCart").addEventListener("click", closeCart);
+backdrop.addEventListener("click", closeCart);
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeCart(); });
 
-function updateCartUI() {
-  const count = cart.reduce((sum, item) => sum + item.qty, 0);
-  const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-
-  document.getElementById("cartCount").textContent = count;
-  document.getElementById("cartTotal").textContent = `₹${total.toFixed(2)}`;
-
-  const cartItemsEl = document.getElementById("cartItems");
-  if (!cart.length) {
-    cartItemsEl.innerHTML = `<p style="color:#6b6259;text-align:center;margin-top:40px;">Your bag is empty.</p>`;
-    return;
-  }
-
-  cartItemsEl.innerHTML = cart.map(item => `
-    <div class="cart-item">
-      <div>
-        <strong>${item.model}</strong> — ${item.name}<br>
-        <small>₹${item.price} × ${item.qty}</small>
-      </div>
-      <button onclick="removeFromCart('${item.model}')" style="background:none;border:none;color:#a33;cursor:pointer;">Remove</button>
-    </div>
-  `).join("");
-}
-
-// Event Listeners
-document.getElementById("menuToggle").onclick = () => document.getElementById("mobileNav").classList.add("open");
-document.getElementById("closeNav").onclick = () => document.getElementById("mobileNav").classList.remove("open");
-document.querySelectorAll(".nav-link").forEach(link => {
-  link.onclick = () => document.getElementById("mobileNav").classList.remove("open");
+document.getElementById("searchToggle").addEventListener("click", () => {
+  document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+  searchInput.focus({ preventScroll: true });
 });
-
-document.getElementById("searchToggle").onclick = () => {
-  const drawer = document.getElementById("searchDrawer");
-  drawer.classList.toggle("open");
-  if (drawer.classList.contains("open")) document.getElementById("searchInput").focus();
-};
-
-document.getElementById("searchInput").addEventListener("input", (e) => {
-  renderCatalog("All", e.target.value);
-  document.getElementById("all-catalog").scrollIntoView({ behavior: "smooth" });
+const menu = document.getElementById("mobileMenu");
+document.getElementById("menuToggle").addEventListener("click", e => {
+  menu.hidden = !menu.hidden;
+  e.currentTarget.setAttribute("aria-expanded", String(!menu.hidden));
 });
-
-document.getElementById("cartToggle").onclick = () => document.getElementById("cartDrawer").classList.add("open");
-document.getElementById("closeCart").onclick = () => document.getElementById("cartDrawer").classList.remove("open");
-
-document.querySelectorAll(".filter-pill").forEach(btn => {
-  btn.onclick = () => {
-    document.querySelectorAll(".filter-pill").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    renderCatalog(btn.dataset.cat);
-  };
-});
-
-document.querySelectorAll(".cat-card").forEach(card => {
-  card.onclick = () => {
-    const cat = card.dataset.filter;
-    document.querySelectorAll(".filter-pill").forEach(b => {
-      b.classList.toggle("active", b.dataset.cat === cat);
-    });
-    renderCatalog(cat);
-    document.getElementById("all-catalog").scrollIntoView({ behavior: "smooth" });
-  };
-});
-
-document.getElementById("whatsappOrderBtn").onclick = () => {
-  if (!cart.length) return alert("Add items to your bag first.");
-  const summary = cart.map(i => `Model ${i.model} (${i.name}) x ${i.qty} = ₹${i.price * i.qty}`).join("%0A");
-  const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
-  window.open(`https://wa.me/64210000000?text=Hi!%20I%20would%20like%20to%20order:%0A${summary}%0A%0ATotal:%20₹${total}`, "_blank");
-};
-
-// Initialize
-renderCatalog();
-updateCartUI();
+menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+  menu.hidden = true;
+  document.getElementById("menuToggle").setAttribute("aria-expanded", "false");
+}));
+document.getElementById("year").textContent = new Date().getFullYear();
+renderProducts();
