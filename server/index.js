@@ -20,8 +20,13 @@ const products = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "products
  * rates and tax treatment after professional review. Supplier INR costs must
  * never be exposed or automatically converted into retail prices.
  */
-const SHIPPING_RATES_NZD = {}; // Example only: { NZ: 8.50, AU: 18.00 }
-const CHECKOUT_ALLOWED_COUNTRIES = ["NZ","AU","US","GB","CA","SG","JP","DE","FR","IE","NL","CH","AE"];
+let SHIPPING_RATES_NZD = {}; // Example: { NZ: 8.50, AU: 18.00 }
+if (process.env.SHIPPING_RATES_JSON) {
+  try { SHIPPING_RATES_NZD = JSON.parse(process.env.SHIPPING_RATES_JSON); } catch (e) { console.error("Invalid SHIPPING_RATES_JSON"); }
+}
+const CHECKOUT_ALLOWED_COUNTRIES = process.env.ALLOWED_COUNTRIES
+  ? process.env.ALLOWED_COUNTRIES.split(",").map(s => s.trim().toUpperCase()).filter(Boolean)
+  : ["NZ","AU","US","GB","CA","SG","JP","DE","FR","IE","NL","CH","AE"];
 
 app.use(helmet({ contentSecurityPolicy: false }));
 app.use(express.static(path.join(__dirname, ".."), { extensions: ["html"] }));
@@ -29,7 +34,7 @@ app.get("/api/store-status", (_req, res) => {
   const pricesReady = products.every(p => Number.isInteger(p.priceNZDCents) && p.priceNZDCents > 0);
   const shippingReady = CHECKOUT_ALLOWED_COUNTRIES.every(c => Number.isFinite(SHIPPING_RATES_NZD[c]) && SHIPPING_RATES_NZD[c] >= 0);
   const taxReady = ["registered", "not_registered"].includes(process.env.GST_STATUS);
-  res.json({ currency:"NZD", fulfilmentOrigin:"New Zealand", worldwideShippingRequested:true,
+  res.json({ currency:"NZD", fulfilmentOrigin:"New Zealand", worldwideShippingRequested:true, allowedCountries:CHECKOUT_ALLOWED_COUNTRIES, shippingRatesNZD:SHIPPING_RATES_NZD,
     checkoutEnabled:Boolean(stripe && pool && pricesReady && shippingReady && taxReady),
     blockers:[...(!stripe?["Stripe secret key is not configured"]:[]),(!pool?["Order database is not configured"]:[]),
       ...(!pricesReady?["Final NZD retail prices are not configured"]:[]),...(!shippingReady?["Shipping rates for all enabled destinations are not configured"]:[]),
