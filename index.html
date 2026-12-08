@@ -3,8 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0b0b">
-  <meta name="description" content="Discover considered everyday jewellery from Koru Collection. Explore earrings, necklaces, rings and more. New Zealand based, with worldwide delivery planned.">
+  <meta name="theme-color" content="#8e6ce6">
+  <meta name="description" content="Discover considered everyday anti-tarnish jewellery from Koru Collection. Explore earrings, necklaces, rings, bracelets and sets. New Zealand based, with worldwide delivery planned.">
+  <meta property="og:title" content="Koru Collection | Considered Everyday Jewellery">
+  <meta property="og:description" content="Affordable anti-tarnish everyday jewellery in NZD. Proudly New Zealand based.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/koru-hero.png">
   <title>Koru Collection | Considered Everyday Jewellery</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,15 +16,27 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Store","name":"Koru Collection","currenciesAccepted":"NZD","areaServed":"New Zealand","description":"New Zealand based jewellery store. Product availability and delivery details are confirmed before launch."}
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Koru Collection",
+    "currenciesAccepted": "NZD",
+    "areaServed": "New Zealand",
+    "description": "New Zealand based jewellery store offering everyday anti-tarnish pieces."
+  }
   </script>
 </head>
 <body>
-  <div class="announcement">NEW ZEALAND LAUNCH · DESIGNED FOR EVERYDAY ELEGANCE</div>
+  <div class="announcement">NEW ZEALAND LAUNCH · ANTI-TARNISH EVERYDAY ELEGANCE</div>
   <header class="site-header">
-    <a class="brand" href="#" aria-label="Koru Collection home"><span class="brand-mark">K</span><span>KORU COLLECTION<small>JEWELLERY FOR EVERY DAY</small></span></a>
+    <a class="brand" href="#" aria-label="Koru Collection home">
+      <span class="brand-mark">K</span>
+      <span>KORU COLLECTION<small>JEWELLERY FOR EVERY DAY</small></span>
+    </a>
     <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="#shop">Shop</a><a href="#story">Our approach</a><a href="#faq">FAQs</a>
+      <a href="#shop">Shop</a>
+      <a href="#story">Our approach</a>
+      <a href="#faq">FAQs</a>
     </nav>
     <div class="header-actions">
       <button class="icon-button" id="searchToggle" aria-label="Open product search">⌕</button>
@@ -28,30 +44,45 @@
       <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
     </div>
   </header>
+
   <nav class="mobile-menu" id="mobileMenu" hidden aria-label="Mobile navigation">
-    <a href="#shop">Shop collection</a><a href="#story">Our approach</a><a href="#faq">FAQs</a>
+    <a href="#shop">Shop collection</a>
+    <a href="#story">Our approach</a>
+    <a href="#faq">FAQs</a>
   </nav>
+
   <section class="hero">
-    <img class="hero-image" src="assets/koru-hero.png" alt="Gold-toned jewellery styled on warm natural stone and linen">
+    <img class="hero-image" src="assets/koru-hero.png" alt="Gold-toned jewellery styled on soft lavender-lit natural stone and linen">
     <div class="hero-copy">
-      <p class="eyebrow">THE KORU SIGNATURE EDIT</p>
-      <h1>Quiet luxury.<br><em>Everyday radiance.</em></h1>
-      <p class="hero-lede">Beautifully considered jewellery, made to bring a little golden moment to every day.</p>
-      <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
-      <p class="hero-note">Proudly New Zealand based · New Zealand launch</p>
+      <div class="hero-card">
+        <p class="eyebrow">THE KORU SIGNATURE EDIT</p>
+        <h1>Quiet luxury.<br><em>Everyday radiance.</em></h1>
+        <p class="hero-lede">Beautifully considered jewellery, made to bring a radiant moment to every day without fade or worry.</p>
+        <a class="button button-primary" href="#shop">Explore the collection <span>↗</span></a>
+        <p class="hero-note">Proudly New Zealand based · New Zealand launch</p>
+      </div>
     </div>
   </section>
+
   <main>
     <section class="intro-strip" id="story">
       <p class="eyebrow">KORU COLLECTION</p>
       <h2>Thoughtful pieces, <em>everyday possibility.</em></h2>
-      <p>Discover affordable everyday jewellery with opening collection prices in NZD. Product photography, final landed costs and delivery options are being confirmed before orders open.</p>
+      <p>Discover affordable everyday jewellery with opening collection prices in NZD. Product photography, final landed costs and delivery options are being confirmed before online orders open.</p>
     </section>
+
     <section class="shop-section" id="shop">
       <div class="section-top">
-        <div><p class="eyebrow">THE COLLECTION</p><h2>Find your <em>favourite.</em></h2></div>
-        <label class="search-field"><span class="sr-only">Search products</span><input id="searchInput" type="search" placeholder="Search style or model…" autocomplete="off"></label>
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Find your <em>favourite.</em></h2>
+        </div>
+        <label class="search-field">
+          <span class="sr-only">Search products</span>
+          <input id="searchInput" type="search" placeholder="Search style or model…" autocomplete="off">
+        </label>
       </div>
+
       <div class="filter-row" id="filters" aria-label="Filter products">
         <button class="filter active" data-category="All">All pieces</button>
         <button class="filter" data-category="Earrings">Earrings</button>
@@ -61,37 +92,64 @@
         <button class="filter" data-category="Anklets">Anklets</button>
         <button class="filter" data-category="Combos">Sets</button>
       </div>
+
       <p class="catalog-note" id="catalogStatus" aria-live="polite">46 designs · Opening NZD prices shown · Orders open once product and delivery details are confirmed.</p>
       <div class="product-grid" id="productGrid"></div>
     </section>
+
     <section class="promise">
       <div><span class="promise-number">01</span><h3>Clear pricing</h3><p>Final prices will be shown in NZD before checkout opens.</p></div>
       <div><span class="promise-number">02</span><h3>Considered delivery</h3><p>Delivery costs and estimated timeframes will be displayed before payment.</p></div>
       <div><span class="promise-number">03</span><h3>Helpful support</h3><p>Customer contact and after-sales details will be published before launch.</p></div>
     </section>
+
     <section class="faq-section" id="faq">
-      <p class="eyebrow">GOOD TO KNOW</p><h2>A few <em>answers.</em></h2>
+      <p class="eyebrow">GOOD TO KNOW</p>
+      <h2>A few <em>answers.</em></h2>
       <details><summary>When can I place an order?</summary><p>Online ordering is not open yet. We are confirming product prices, photographs, stock, shipping and business details first.</p></details>
       <details><summary>Where will you ship?</summary><p>Koru Collection plans to fulfil orders from New Zealand and offer worldwide delivery. Destination coverage, rates, customs responsibilities and delivery estimates will be published once confirmed.</p></details>
-      <details><summary>What currency will prices use?</summary><p>Customer-facing prices are planned to be displayed in New Zealand dollars (NZD). Supplier costs are not retail prices and will not be shown to customers.</p></details>
+      <details><summary>What currency will prices use?</summary><p>Customer-facing prices are displayed in New Zealand dollars (NZD). Supplier costs are not retail prices and are never shown to customers.</p></details>
       <details><summary>What about GST?</summary><p>GST treatment is being confirmed. The store will display tax information accurately once the business’s registration status and pricing approach are finalised.</p></details>
     </section>
   </main>
+
   <footer class="footer">
     <div class="footer-main">
-      <div><a class="brand brand-footer" href="#"><span class="brand-mark">K</span><span>KORU COLLECTION<small>JEWELLERY FOR EVERY DAY</small></span></a><p class="footer-copy">A New Zealand-based jewellery store in the making.</p></div>
+      <div>
+        <a class="brand brand-footer" href="#">
+          <span class="brand-mark">K</span>
+          <span>KORU COLLECTION<small>JEWELLERY FOR EVERY DAY</small></span>
+        </a>
+        <p class="footer-copy">A New Zealand-based jewellery store in the making.</p>
+      </div>
       <div><h3>Explore</h3><a href="#shop">Collection</a><a href="#story">Our approach</a><a href="#faq">FAQs</a></div>
-      <div><h3>Information</h3><a href="policies/shipping.html">Shipping information</a><a href="policies/returns.html">Returns & consumer rights</a><a href="policies/privacy.html">Privacy notice</a><a href="policies/terms.html">Website terms</a></div>
+      <div><h3>Information</h3><a href="policies/shipping.html">Shipping information</a><a href="policies/returns.html">Returns &amp; consumer rights</a><a href="policies/privacy.html">Privacy notice</a><a href="policies/terms.html">Website terms</a></div>
       <div><h3>Get in touch</h3><p>Customer support details will be published before orders open.</p></div>
     </div>
-    <div class="footer-bottom"><span>© <span id="year"></span> Koru Collection</span><span>Prices intended to be displayed in NZD</span></div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Koru Collection</span>
+      <span>Prices displayed in NZD</span>
+    </div>
   </footer>
+
   <div class="drawer-backdrop" id="backdrop" hidden></div>
   <aside class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
-    <div class="drawer-head"><h2 id="cartTitle">Your bag <span id="drawerCount">(0)</span></h2><button id="closeCart" aria-label="Close bag">×</button></div>
-    <div class="drawer-items" id="cartItems"><p class="empty-bag">Your bag is waiting for something lovely.</p></div>
-    <div class="drawer-foot"><p class="cart-total"><span>Subtotal</span><strong id="cartTotal">NZ$0.00</strong></p><p class="checkout-hold">Ordering is not open yet. Final NZD retail prices, shipping rates and tax settings must be confirmed before secure checkout can be enabled.</p><button class="button button-disabled" disabled>Checkout opening soon</button></div>
+    <div class="drawer-head">
+      <h2 id="cartTitle">Your bag <span id="drawerCount">(0)</span></h2>
+      <button id="closeCart" aria-label="Close bag">×</button>
+    </div>
+    <div class="drawer-items" id="cartItems">
+      <p class="empty-bag">Your bag is waiting for something lovely.</p>
+    </div>
+    <div class="drawer-foot">
+      <p class="cart-total"><span>Subtotal</span><strong id="cartTotal">NZ$0.00</strong></p>
+      <div id="checkoutControls">
+        <p class="checkout-hold">Ordering is not open yet. Final NZD retail prices, shipping rates and tax settings must be confirmed before secure checkout can be enabled.</p>
+        <button class="button button-disabled" id="checkoutBtn" disabled>Checkout opening soon</button>
+      </div>
+    </div>
   </aside>
+
   <script src="app.js" defer></script>
 </body>
 </html>

@@ -4,321 +4,459 @@
     "name": "Crimson Mini Drop Studs",
     "category": "Earrings",
     "priceNZDCents": 1990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a99.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A260",
     "name": "Sculpted Wave Hoop Earrings",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a260.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A209",
     "name": "Multi-Hoop Gold Statement Pack",
     "category": "Combos",
     "priceNZDCents": 3490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a209.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A128",
     "name": "Teardrop Satin Gold Drops",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a128.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A280",
     "name": "Ruby Petite Heart Studs",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a280.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A101",
     "name": "Pearl Dangle Minimalist Earrings",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a101.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "B271",
     "name": "Textured Sunburst Disc Studs",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/b271.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "B80",
     "name": "Signature Bold Sleek Cuff Bangle",
     "category": "Bracelets",
     "priceNZDCents": 3490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/b80.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "B67",
     "name": "Ribbed Dome Statement Ring",
     "category": "Rings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/b67.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "B64",
     "name": "Midnight Sapphire Signet Ring",
     "category": "Rings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/b64.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "B65",
     "name": "Crisscross Criss-Band Gold Ring",
     "category": "Rings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/b65.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A117",
     "name": "Dainty Crystal Ear Cuff Duo",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a117.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "B224",
     "name": "Swirl Medallion Pendant Chain",
     "category": "Necklaces",
     "priceNZDCents": 2990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/b224.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A187",
     "name": "Enamel Crimson Clover Drops",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a187.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A229",
     "name": "6-Pair Everyday Hoop Set",
     "category": "Combos",
     "priceNZDCents": 3990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a229.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A90",
     "name": "Crystal Dewdrop Dangle Studs",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a90.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A73",
     "name": "Classic Pearl Halo Studs",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a73.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A255",
     "name": "Emerald Cut Bezel Chain Necklace",
     "category": "Necklaces",
     "priceNZDCents": 3490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a255.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A181",
     "name": "Velvet Noir Drop Earrings",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a181.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A195",
     "name": "Blush Pearl Solitaire Studs",
     "category": "Earrings",
     "priceNZDCents": 1990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a195.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "B192",
     "name": "Delicate Clover Charm Necklace",
     "category": "Necklaces",
     "priceNZDCents": 2990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/b192.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A104",
     "name": "Obsidian Disc Minimal Studs",
     "category": "Earrings",
     "priceNZDCents": 1990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a104.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A127",
     "name": "Brushed Gold Oval Drop Earrings",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a127.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "B113",
     "name": "Layered Dainty Bar Necklace",
     "category": "Necklaces",
     "priceNZDCents": 3290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/b113.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A282",
     "name": "9-Pair Luxe Stud & Pearl Box",
     "category": "Combos",
     "priceNZDCents": 3990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a282.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A103",
     "name": "Mother-of-Pearl Heart Studs",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a103.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A61",
     "name": "Dainty Gold Bead Charm Anklet",
     "category": "Anklets",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a61.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A246",
     "name": "Open Geometric Teardrop Hoops",
     "category": "Earrings",
     "priceNZDCents": 2790,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a246.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A177",
     "name": "Two-Tone Monochrome Enamel Studs",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a177.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A196",
     "name": "Butterfly Pearl Threader Drops",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a196.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A189",
     "name": "Petite Solitaire Heart Necklace",
     "category": "Necklaces",
     "priceNZDCents": 2990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a189.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A3",
     "name": "Emerald Drop Statement Studs",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a3.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A141",
     "name": "Sky Blue Enamel Heart Studs",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a141.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A51",
     "name": "Mini Daisy CZ Ear Studs",
     "category": "Earrings",
     "priceNZDCents": 1990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a51.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A165",
     "name": "Chunky Ribbed Huggie Hoops",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a165.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A222",
     "name": "Woven Gold Band Statement Ring",
     "category": "Rings",
     "priceNZDCents": 2790,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a222.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A178",
     "name": "Monarch Butterfly Mini Studs",
     "category": "Earrings",
     "priceNZDCents": 1990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a178.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A199",
     "name": "Twist Rope Huggie Earrings",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a199.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A322",
     "name": "Minimalist Stackable Band Set",
     "category": "Rings",
     "priceNZDCents": 2990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a322.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A310",
     "name": "Molten Gold Dome Stud Earrings",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a310.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A171",
     "name": "Noir & Gold Floral Drop Studs",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a171.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A166",
-    "name": "Crystal Pavé Square Huggies",
+    "name": "Crystal Pav\u00e9 Square Huggies",
     "category": "Earrings",
     "priceNZDCents": 2790,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a166.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A84",
     "name": "Teal Stone Vintage Oval Studs",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a84.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A136",
     "name": "Floral Pearl Cluster Studs",
     "category": "Earrings",
     "priceNZDCents": 2290,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a136.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A156",
     "name": "Sapphire Square Frame Studs",
     "category": "Earrings",
     "priceNZDCents": 2490,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a156.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   },
   {
     "model": "A60",
     "name": "Classic Petite Knot Studs",
     "category": "Earrings",
     "priceNZDCents": 1990,
-    "pricingLabel": "Opening collection price"
+    "pricingLabel": "Opening collection price",
+    "image": "assets/products/a60.jpg",
+    "description": "Everyday anti-tarnish finish. Full dimensions and care notes confirmed prior to dispatch.",
+    "inStock": true
   }
 ]
